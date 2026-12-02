@@ -1,74 +1,439 @@
-[
-    {"name":"新品资源","api":"shturl.cc/ikjdGR1X4IQ7D2hD6Jn066WwphG77Rb"},
-    {"name":"360资源","api":"https://360zy.com/api.php/provide/vod"},
-    {"name":"豪华资源","api":"https://haohuazy.com/api.php/provide/vod"},
-    {"name":"最大资源","api":"http://zuidazy.me/api.php/provide/vod"},
-    {"name":"红牛资源","api":"http://hongniuzy2.com/api.php/provide/vod"},
-    {"name":"金鹰资源","api":"http://jyzyapi.com/provide/vod/from/jinyingm3u8"},
-    {"name":"极速资源","api":"https://jszyapi.com/api.php/provide/vod"},
-    {"name":"爱奇艺资源","api":"https://iqiyizyapi.com/api.php/provide/vod"},
-    {"name":"猫眼资源","api":"https://api.maoyanapi.top/api.php/provide/vod"},
-    {"name":"虎牙资源","api":"https://huyazy.net/api.php/provide/vod"},
-    {"name":"速播资源","api":"https://subocj.com/api.php/provide/vod"},
-    {"name":"黑料资源","api":"shturl.cc/uhJoqBeLjarSu3g4aVQ9i7tNObgWx1FNdg"},
-    {"name":"U酷资源","api":"https://api.ukuapi88.com/api.php/provide/vod"},
-    {"name":"魔都动漫","api":"https://caiji.moduapi.cc/api.php/provide/vod"},
-    {"name":"红牛资源2","api":"http://hongniuzy2.com/api.php/provide/vod/from/hnm3u8"},
-    {"name":"量子资源","api":"http://cj.lziapi.com/api.php/provide/vod/from/lzm3u8"},
-    {"name":"光速资源","api":"http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8"},
-    {"name":"奥斯卡资源网","api":"shturl.cc/1yA30bQGBiV03Y1GRE0jhFswmk745"},
-    {"name":"老鸭资源采集","api":"http://api.apilyzy.com/api.php/provide/vod"},
-    {"name":"U酷资源2","api":"http://api.ukuapi.com/api.php/provide/vod"},
-    {"name":"北斗星资源","api":"http://m3u8.bdxzyapi.com/api.php/provide/vod"},
-    {"name":"樱花资源网","api":"http://m3u8.apiyhzy.com/api.php/provide/vod"},
-    {"name":"酷点资源","api":"http://api.kuapi.cc/api.php/provide/vod"},
-    {"name":"闪电资源","api":"http://sdzyapi.com/api.php/provide/vod"},
-    {"name":"飞速资源","api":"http://feisuzy.com/api.php/provide/vod"},
-    {"name":"快播资源","api":"http://www.kuaibozy.com/api.php/provide/vod"},
-    {"name":"百度资源","api":"http://api.apibdzy.com/api.php/provide/vod"},
-    {"name":"艾旦影视","api":"http://lovedan.net/api.php/provide/vod"},
-    {"name":"飘花电影","api":"http://www.zzrhgg.com/api.php/provide/vod"},
-    {"name":"网民电影","api":"http://prinevillesda.org/api.php/provide/vod"},
-    {"name":"丝袜资源","api":"http://siwazyw.cc/api.php/provide/vod"},
-    {"name":"海外看资源","api":"http://haiwaikan.com/api.php/provide/vod"},
-    {"name":"海外看点播","api":"https://haiwaikan.com/api.php/provide/vod/"},
-    {"name":"360点播","api":"https://360zy.com/api.php/provide/vod/"},
-    {"name":"黑木耳点播","api":"https://www.heimuer.tv/api.php/provide/vod"},
-    {"name":"刺桐点播","api":"http://ys9.cttv.vip/api.php/provide/vod/"},
-    {"name":"官网点播","api":"http://gwcms.cttv.vip/api.php/provide/vod/"},
-    {"name":"业余点播","api":"https://yyff.540734621.xyz/api.php/provide/vod/"},
-    {"name":"华为吧点播","api":"https://hw8.live/api.php/provide/vod/"},
-    {"name":"小黄人点播","api":"https://iqyi.xiaohuangrentv.com/api.php/provide/vod/"},
-    {"name":"牛牛点播","api":"https://api.niuniuzy.me/api.php/provide/vod/"},
-    {"name":"丫丫点播","api":"https://cj.yayazy.net/api.php/provide/vod/"},
-    {"name":"U酷点播","api":"https://api.ukuapi.com/api.php/provide/vod/"},
-    {"name":"豪华点播","api":"https://hhzyapi.com/api.php/provide/vod"},
-    {"name":"极速点播","api":"https://jszyapi.com/api.php/provide/vod"},
-    {"name":"四九点播","api":"https://49zyw.com/api.php/provide/vod/"},
-    {"name":"索尼点播","api":"https://suoniapi.com/api.php/provide/vod/"},
-    {"name":"ikun点播","api":"https://ikunzyapi.com/api.php/provide/vod/"},
-    {"name":"非凡点播","api":"http://cj.ffzyapi.com/api.php/provide/vod/"},
-    {"name":"量子点播","api":"https://cj.lziapi.com/api.php/provide/vod/"},
-    {"name":"暴风点播","api":"https://bfzyapi.com/api.php/provide/vod/"},
-    {"name":"红牛点播","api":"https://www.hongniuzy2.com/api.php/provide/vod/"},
-    {"name":"飞速点播","api":"https://www.feisuzyapi.com/api.php/provide/vod/"},
-    {"name":"快看点播","api":"https://www.kuaikan-api.com/api.php/provide/vod/"},
-    {"name":"熊掌点播","api":"https://xzcjz.com/api.php/provide/vod/"},
-    {"name":"快车道播","api":"https://caiji.kczyapi.com/api.php/provide/vod/from/kcm3u8/"},
-    {"name":"闪电点播","api":"http://sdzyapi.com/api.php/provide/vod/"},
-    {"name":"樱花点播","api":"https://m3u8.apiyhzy.com/api.php/provide/vod/"},
-    {"name":"卧龙点播","api":"https://collect.wolongzyw.com/api.php/provide/vod/"},
-    {"name":"飘花点播","api":"http://www.ahjiuman.com/api.php/provide/vod/at/json"},
-    {"name":"天翼点播","api":"https://www.911ysw.top/tianyi.php/provide/vod/"},
-    {"name":"虎牙点播","api":"https://www.huyaapi.com/api.php/provide/vod/"},
-    {"name":"百度点播","api":"https://api.apibdzy.com/api.php/provide/vod/"},
-    {"name":"飘零点播","api":"https://p2100.net/api.php/provide/vod/"},
-    {"name":"无尽点播","api":"https://api.wujinapi.com/api.php/provide/vod/"},
-    {"name":"速博点播","api":"https://subocaiji.com/api.php/provide/vod/"},
-    {"name":"魔都点播","api":"https://caiji.moduapi.cc/api.php/provide/vod/"},
-    {"name":"最大点播","api":"http://zuidazy.me/api.php/provide/vod/"},
-    {"name":"奇虎点播","api":"https://caiji.qhzyapi.com/api.php/provide/vod/"},
-    {"name":"火狐点播","api":"https://hhzyapi.com/api.php/provide/vod/"},
-    {"name":"新浪点播","api":"https://api.xinlangapi.com/xinlangapi.php/provide/vod/"},
-    {"name":"快云点播","api":"https://www.kuaiyunzy.com/api.php/provide/vod/"}
-]
+{
+    "name": "我的源合集",
+    "version": 2,
+    "sources": [
+        {
+            "name": "新品资源",
+            "url": "shturl.cc/w5njrqD7LgFyWhjNTr0CbqqJZfIvdLU",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "360资源",
+            "url": "shturl.cc/c24ZAdSurNercjQhpkpSXOw1x8A",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "豪华资源",
+            "url": "https://haohuazy.com/api.php/provide/vod",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "最大资源",
+            "url": "http://zuidazy.me/api.php/provide/vod",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "红牛资源",
+            "url": "http://hongniuzy2.com/api.php/provide/vod",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "金鹰资源",
+            "url": "http://jyzyapi.com/provide/vod/from/jinyingm3u8",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "极速资源",
+            "url": "https://jszyapi.com/api.php/provide/vod",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "爱奇艺资源",
+            "url": "shturl.cc/NMgndZG5DXg7kEpdenVqrRWfORhBFGs1",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "猫眼资源",
+            "url": "https://api.maoyanapi.top/api.php/provide/vod",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "虎牙资源",
+            "url": "https://huyazy.net/api.php/provide/vod",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "速播资源",
+            "url": "https://subocj.com/api.php/provide/vod",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "黑料资源",
+            "url": "shturl.cc/mc0yF1r5mTnsLT8jP5GeC3uxSqNO6GNo2N",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "U酷资源",
+            "url": "shturl.cc/qoiIRJI6VjLaWMy440dNcRnPFAdUrFHlqY",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "魔都动漫",
+            "url": "shturl.cc/YtGa2RvWzeWurOi7rF6aJpYTvQU2Leb80w",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "紅牛資源",
+            "url": "http://hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "量子資源",
+            "url": "http://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "光速资源",
+            "url": "http://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "奥斯卡资源网",
+            "url": "shturl.cc/GAwiWppEQr4kDt1mOGrCUJNweYo5x",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "老鸭资源采集",
+            "url": "shturl.cc/mGwrhl4YGFGYo094xaj6cqCDOzmViQPS",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "U酷资源2",
+            "url": "http://api.ukuapi.com/api.php/provide/vod",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "北斗星资源",
+            "url": "http://m3u8.bdxzyapi.com/api.php/provide/vod",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "樱花资源网",
+            "url": "http://m3u8.apiyhzy.com/api.php/provide/vod",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "酷点资源",
+            "url": "http://api.kuapi.cc/api.php/provide/vod",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "闪电资源",
+            "url": "http://sdzyapi.com/api.php/provide/vod",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "飞速资源",
+            "url": "shturl.cc/yUKi8JoiekcyexQpKrIiN7EXP3Lm",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "快播资源",
+            "url": "http://www.kuaibozy.com/api.php/provide/vod",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "百度资源",
+            "url": "http://api.apibdzy.com/api.php/provide/vod",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "艾旦影视",
+            "url": "shturl.cc/q3YZWSulaZbOkNZaRGJi6fCt3tkm",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "飘花电影",
+            "url": "shturl.cc/jAmTQjmRr3dWS1e0ffIoxd4atfHB62H",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "网民电影",
+            "url": "shturl.cc/v8NNM3IFeGYBdIqnqJZI6dhKG2gHlnlWRF",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "丝袜资源",
+            "url": "shturl.cc/wJiq9fHIUdJtYehTMcZsQs2L7kd",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "海外看資源",
+            "url": "shturl.cc/h2Mdmz2h2Vw2kaYuUDUuCXaERHw6wg",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "海外看|点播🪜",
+            "url": "shturl.cc/UnWvKmfAaDvyIX44F82cYMeKbb2EDrS6",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "360|点播",
+            "url": "shturl.cc/c24ZAdSurNercjQhpkpSXOw1x8A/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "黑木耳|点播",
+            "url": "shturl.cc/tABYm368nmD7mUCVBCWmV1OuGJh6FblV",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "刺桐|点播",
+            "url": "http://ys9.cttv.vip/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "官网|点播",
+            "url": "http://gwcms.cttv.vip/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "业余|点播",
+            "url": "https://yyff.540734621.xyz/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "华为吧|点播",
+            "url": "shturl.cc/uQCzodGWoSAuy4BRraHsKcSrVpb",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "小黄人|点播",
+            "url": "https://iqyi.xiaohuangrentv.com/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "牛牛|点播",
+            "url": "https://api.niuniuzy.me/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "丫丫|点播",
+            "url": "https://cj.yayazy.net/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "U酷|点播",
+            "url": "https://api.ukuapi.com/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "豪华|点播",
+            "url": "shturl.cc/HjCdQS3QCKNlbq5nypAxnc9j6hIAF",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "极速|点播",
+            "url": "https://jszyapi.com/api.php/provide/vod",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "四九|点播",
+            "url": "https://49zyw.com/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "索尼|点播",
+            "url": "https://suoniapi.com/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "ikun|点播",
+            "url": "https://ikunzyapi.com/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "非凡|点播",
+            "url": "http://cj.ffzyapi.com/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "量子|点播",
+            "url": "https://cj.lziapi.com/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "暴风|点播",
+            "url": "https://bfzyapi.com/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "红牛|点播",
+            "url": "https://www.hongniuzy2.com/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "飞速|点播",
+            "url": "https://www.feisuzyapi.com/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "快看|点播",
+            "url": "https://www.kuaikan-api.com/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "熊掌|点播",
+            "url": "https://xzcjz.com/api.php/provide/vod",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "快车|点播",
+            "url": "shturl.cc/fa74H37UYDEB0wLCd4Fz15erv5JpGd8bqPsX76G5JiW18w2S",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "闪电|点播",
+            "url": "http://sdzyapi.com/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "樱花|点播",
+            "url": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "卧龙|点播",
+            "url": "https://collect.wolongzyw.com/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "飘花|点播",
+            "url": "shturl.cc/xBk2SKEMICbxKDVJzwZESkem0SwT0lvF6edyVPdoj",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "天翼|点播",
+            "url": "shturl.cc/0I1JXb7BedUXXXAkt53zAF6j5GyyECCFPW7W",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "虎牙|点播",
+            "url": "https://www.huyaapi.com/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "百度|点播",
+            "url": "https://api.apibdzy.com/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "飘零|点播",
+            "url": "shturl.cc/6Q1QXpEYHGl9hhzhNpWmmThMUIZv",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "无尽|点播",
+            "url": "https://api.wujinapi.com/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "速博|点播",
+            "url": "https://subocaiji.com/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "魔都|点播",
+            "url": "shturl.cc/YtGa2RvWzeWurOi7rF6aJpYTvQU2Leb80w/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "最大|点播",
+            "url": "http://zuidazy.me/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "奇虎|点播",
+            "url": "https://caiji.qhzyapi.com/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "火狐|点播",
+            "url": "shturl.cc/HjCdQS3QCKNlbq5nypAxnc9j6hIAF/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "新浪|点播",
+            "url": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        },
+        {
+            "name": "快云|点播",
+            "url": "https://www.kuaiyunzy.com/api.php/provide/vod/",
+            "detail": "",
+            "isAdult": false
+        }
+    ],
+    "liveSources": []
+}
